@@ -329,7 +329,8 @@ footer b{color:var(--on-navy);font-family:var(--display)}
 .spec div:last-child{border-right:0}
 .spec dt{font-size:.8rem;color:var(--ink-soft)}
 .spec dd{margin:2px 0 0;font-family:var(--display);font-weight:800;font-size:1.3rem;font-variant-numeric:tabular-nums}
-#lsvt .media{max-width:340px}
+.media.portrait{max-width:320px}
+@media (max-width:640px){.media.portrait{max-width:260px;margin-inline:auto}}
 .cta{background:var(--navy-deep);color:var(--on-navy);border-radius:12px;padding:32px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
 .cta h2{color:var(--on-navy);font-size:1.5rem}
 .cta p{color:color-mix(in srgb,var(--on-navy) 80%,transparent);margin-top:6px}
@@ -402,7 +403,7 @@ footer b{color:var(--on-navy);font-family:var(--display)}
         </dl>
         <p class="note">실제 횟수와 일정은 첫 상담에서 현재 상태와 생활 일정을 함께 보고 정합니다. 운동은 담당 의사의 진료를 대신하지 않습니다.</p>
       </div>
-      <div class="media">
+      <div class="media portrait">
         <figure class="wide"><img src="/img/lsvt-big.jpg" alt="균형 패드 위에서 재활운동전문가와 마주 서서 양팔을 크게 들어 올리는 1:1 운동" width="900" height="1599" loading="lazy"></figure>
       </div>
     </div>
@@ -428,9 +429,8 @@ footer b{color:var(--on-navy);font-family:var(--display)}
           </div>
         </div>
       </div>
-      <div class="media">
-        <figure><img src="/img/seated-reach.jpg" alt="앉은 자세에서 재활운동전문가와 함께 양팔을 위로 뻗는 파킨슨 운동" width="833" height="1440" loading="lazy"></figure>
-        <figure><img src="/img/gait-ladder.jpg" alt="바닥 사다리를 따라 걸음 폭을 연습하는 1:1 운동" width="614" height="1066" loading="lazy"></figure>
+      <div class="media portrait">
+        <figure class="wide"><img src="/img/gait-ladder.jpg" alt="바닥 사다리를 따라 걸음 폭을 연습하는 1:1 운동" width="614" height="1066" loading="lazy"></figure>
       </div>
     </div>
   </section>
