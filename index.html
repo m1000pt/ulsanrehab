@@ -70,6 +70,146 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "울산재활운동센터 재활운동전문가",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Person",
+    "name": "임재우",
+    "jobTitle": "대표, 물리치료사 출신 재활운동전문가",
+    "image": "https://ulsanrehab.kr/img/staff-lim.jpg",
+    "worksFor": {
+     "@type": "LocalBusiness",
+     "name": "울산재활운동센터",
+     "url": "https://ulsanrehab.kr/"
+    },
+    "hasCredential": [
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "물리치료사 면허"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "파킨슨 전문재활운동(LSVT BIG) 코스 이수"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "운동처방사 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "생활스포츠지도사 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "사회복지사 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "고유수용성신경근촉진법 학회(PNF) 국제코스 이수"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "보바스 Movement Analysis 코스 이수"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "인체공학적 운동역학분석학회(KEMA) 코스 이수"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "FMS Lv 1 · SFMA Lv 1"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Person",
+    "name": "김광락",
+    "jobTitle": "방문재활 강사, 물리치료사 출신 재활운동전문가",
+    "image": "https://ulsanrehab.kr/img/staff-kim.jpg",
+    "worksFor": {
+     "@type": "LocalBusiness",
+     "name": "울산재활운동센터",
+     "url": "https://ulsanrehab.kr/"
+    },
+    "hasCredential": [
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "물리치료사 면허"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "운동처방사 1급 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "대한재활의학회 중추신경계발달재활치료 과정 이수"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "고유수용성신경근촉진법 학회(PNF) part A, B 이수"
+     }
+    ]
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Person",
+    "name": "권오준",
+    "jobTitle": "방문재활 팀장, 작업치료사 출신 재활운동전문가",
+    "image": "https://ulsanrehab.kr/img/staff-kwon.jpg",
+    "worksFor": {
+     "@type": "LocalBusiness",
+     "name": "울산재활운동센터",
+     "url": "https://ulsanrehab.kr/"
+    },
+    "hasCredential": [
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "작업치료사 면허"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "운동처방사 1급 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "연하재활전문가 성인기본과정 수료"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Bobath Introductory · Basic Course 수료"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "사회복지사 2급 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "응급처치법 1급 자격"
+     },
+     {
+      "@type": "EducationalOccupationalCredential",
+      "name": "치매선별검사교육(SMMSE-DS) 수료"
+     }
+    ]
+   }
+  }
+ ]
+}
+</script>
 <style>
 *{box-sizing:border-box}
 html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -261,6 +401,28 @@ footer b{color:var(--on-navy);font-family:var(--display)}
   .visit .btn-primary{width:100%;justify-content:center}
   footer .wrap{flex-direction:column}
 }
+/* staff */
+.staff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px;align-items:start}
+.staff{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}
+.staff > img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center 10%;background:var(--bg)}
+.staff-body{padding:20px 22px 22px;min-width:0}
+.staff h3{font-size:1.35rem;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.staff-role{font-family:var(--body);font-size:.85rem;font-weight:500;color:var(--navy)}
+.staff-lic{font-size:.88rem;color:var(--ink-soft);margin-top:2px}
+.staff h4{font-family:var(--display);font-size:.78rem;letter-spacing:.06em;color:var(--ink-soft);margin:16px 0 6px}
+.staff-list{list-style:none;margin:0;padding:0;font-size:.92rem;line-height:1.6}
+.staff-list li{padding:3px 0 3px 14px;position:relative}
+.staff-list li::before{content:"";position:absolute;left:0;top:.85em;width:5px;height:5px;border-radius:50%;background:var(--mustard)}
+.more-cred{margin-top:8px;font-size:.9rem;border:0;background:transparent;padding:0}
+.more-cred summary{cursor:pointer;color:var(--navy);font-weight:500;padding:4px 0;list-style:none}
+.more-cred summary::-webkit-details-marker{display:none}
+.more-cred summary::after{content:" +"}
+.more-cred[open] summary::after{content:" −"}
+.more-cred ul{list-style:none;margin:4px 0 0;padding:0;line-height:1.6}
+.more-cred li{padding:3px 0 3px 14px;position:relative}
+.more-cred li::before{content:"";position:absolute;left:0;top:.85em;width:5px;height:5px;border-radius:50%;background:var(--line)}
+@media (max-width:960px){.staff-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.staff-grid{grid-template-columns:1fr;gap:14px}.staff{display:grid;grid-template-columns:104px 1fr;align-items:start}.staff > img{height:auto;aspect-ratio:3/4;align-self:start}.staff-body{padding:14px 16px 16px}.staff h3{font-size:1.15rem}}
 </style>
 </head>
 <body>
@@ -325,6 +487,53 @@ footer b{color:var(--on-navy);font-family:var(--display)}
         <img src="img/home-visit-walker2.jpg" alt="댁에서 보행기를 잡고 선 어르신과 마주 앉아 손을 받쳐 주는 재활운동전문가" width="918" height="534" loading="lazy">
         <figcaption>방문 1:1 운동</figcaption>
       </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="block" id="team">
+    <div class="wrap">
+      <span class="eyebrow">재활운동전문가 소개</span>
+      <h2>병원 재활치료센터에서 10년 넘게 일한 전문가들이 지도합니다</h2>
+      <p class="lead" style="margin-top:12px">물리치료사·작업치료사 출신 재활운동전문가가 직접 평가하고, 1:1 운동과 방문 운동을 맡습니다.</p>
+      <div class="staff-grid">
+        <article class="staff" id="staff-lim">
+          <img src="img/staff-lim.jpg" alt="임재우 대표 프로필 사진" width="420" height="615" loading="lazy">
+          <div class="staff-body">
+            <h3>임재우 <span class="staff-role">대표</span></h3>
+            <p class="staff-lic">물리치료사 출신 재활운동전문가</p>
+            <h4>경력</h4>
+            <ul class="staff-list"><li>前 일산 힐링스병원 재활치료센터</li><li>前 울산 시티2병원 재활치료센터 실장</li><li>現 울산척수장애인재활지원센터 헬스케어 강사</li><li>現 대한물리치료사협회 울산시회 대외협력부회장</li></ul>
+            <h4>자격 · 교육</h4>
+            <ul class="staff-list"><li>물리치료사 면허</li><li>파킨슨 전문재활운동(LSVT BIG) 코스 이수</li><li>운동처방사 자격</li><li>생활스포츠지도사 자격</li></ul>
+            <details class="more-cred"><summary>자격·교육 더보기 (5)</summary><ul><li>사회복지사 자격</li><li>고유수용성신경근촉진법 학회(PNF) 국제코스 이수</li><li>보바스 Movement Analysis 코스 이수</li><li>인체공학적 운동역학분석학회(KEMA) 코스 이수</li><li>FMS Lv 1 · SFMA Lv 1</li></ul></details>
+          </div>
+        </article>
+        <article class="staff" id="staff-kim">
+          <img src="img/staff-kim.jpg" alt="김광락 방문재활 강사 프로필 사진" width="420" height="580" loading="lazy">
+          <div class="staff-body">
+            <h3>김광락 <span class="staff-role">방문재활 강사</span></h3>
+            <p class="staff-lic">물리치료사 출신 재활운동전문가</p>
+            <h4>경력</h4>
+            <ul class="staff-list"><li>前 울산 세민병원 재활치료센터</li><li>前 울산 시티2병원 재활치료센터</li><li>現 울산재활운동센터 방문재활 강사</li></ul>
+            <h4>자격 · 교육</h4>
+            <ul class="staff-list"><li>물리치료사 면허</li><li>운동처방사 1급 자격</li><li>대한재활의학회 중추신경계발달재활치료 과정 이수</li><li>고유수용성신경근촉진법 학회(PNF) part A, B 이수</li></ul>
+            
+          </div>
+        </article>
+        <article class="staff" id="staff-kwon">
+          <img src="img/staff-kwon.jpg" alt="권오준 방문재활 팀장 프로필 사진" width="420" height="578" loading="lazy">
+          <div class="staff-body">
+            <h3>권오준 <span class="staff-role">방문재활 팀장</span></h3>
+            <p class="staff-lic">작업치료사 출신 재활운동전문가</p>
+            <h4>경력</h4>
+            <ul class="staff-list"><li>前 부천 휴앤휴병원 재활치료센터</li><li>前 울산 시티2병원 재활치료센터</li><li>現 울산재활운동센터 방문재활 팀장</li></ul>
+            <h4>자격 · 교육</h4>
+            <ul class="staff-list"><li>작업치료사 면허</li><li>운동처방사 1급 자격</li><li>연하재활전문가 성인기본과정 수료</li><li>Bobath Introductory · Basic Course 수료</li></ul>
+            <details class="more-cred"><summary>자격·교육 더보기 (3)</summary><ul><li>사회복지사 2급 자격</li><li>응급처치법 1급 자격</li><li>치매선별검사교육(SMMSE-DS) 수료</li></ul></details>
+          </div>
+        </article>
       </div>
     </div>
   </section>
